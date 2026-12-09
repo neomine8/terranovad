@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123d2d">
+  <meta name="description" content="Association environnementale : sensibilisation, actions écologiques et campagne 1970–2026–2100 pour protéger notre planète.">
+  <title>Bénévoles — TerraNova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header" id="haut">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="TerraNova, accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M39.5 7.5C24 7 11 13.3 9.3 25.2 8 34.4 15.8 40 23.2 36.5 34.4 31.2 38.8 18.6 39.5 7.5Z" fill="currentColor"/><path d="M8 40c7.5-10.2 15-15.5 25-22" stroke="#f4f7ed" stroke-width="2.8" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-copy"><strong>TERRANOVA</strong><small>ENSEMBLE POUR LA PLANÈTE</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+        <a href="index.html#association">Association</a>
+        <a href="index.html#campagne">Notre campagne</a>
+        <a href="index.html#actions">Nos actions</a>
+        <a href="index.html#odd">Les ODD</a>
+        <a href="benevoles.html" aria-current="page">Bénévoles</a>
+        <a href="index.html#contact" class="nav-cta">Nous contacter <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow eyebrow-light"><i></i> DEVENIR BÉNÉVOLE</span>
+        <h1>Nos<br><em>bénévoles.</em></h1>
+        <p>Ils ont rejoint l’aventure TerraNova. Chaque personne qui nous écrit depuis le formulaire de contact apparaît ici avec son prénom et son message ; l’adresse e-mail reste privée.</p>
+      </div>
+    </section>
+
+    <section class="volunteers section-pad">
+      <div class="container volunteers-wrap">
+        <div class="wall">
+          <div class="wall-head"><h2>Le mur des bénévoles</h2><span class="wall-count" id="wall-count">0 bénévole</span></div>
+          <p class="wall-join">Envie d’apparaître ici ? <a href="index.html#contact">Remplissez le formulaire de contact →</a></p>
+          <div class="wall-list" id="wall-list" aria-live="polite"></div>
+          <button class="wall-clear" id="wall-clear" type="button" hidden>Effacer toutes les données</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main"><a class="brand brand-footer" href="index.html"><span class="brand-mark">♧</span><span class="brand-copy"><strong>TERRANOVA</strong><small>ENSEMBLE POUR LA PLANÈTE</small></span></a><p>Ne détruisons pas aujourd’hui<br>ce dont nos enfants auront besoin demain.</p><div class="footer-right"><a class="social-link" href="https://www.instagram.com/terra.nova.2026/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a><a class="social-link" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a><a class="back-top" href="index.html">RETOUR À L’ACCUEIL ↑</a></div></div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> TerraNova — Projet associatif.</span><span>FAIT AVEC ENGAGEMENT POUR LA PLANÈTE.</span></div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/volunteers.js"></script>
+</body>
+</html>
